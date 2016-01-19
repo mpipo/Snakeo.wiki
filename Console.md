@@ -19,3 +19,6 @@ new Console(int x, int y, int width, int height, String ConsoleType).draw(graphi
 
 ## Available console themes
 - Default
+- Source
+- Beth's (TES, FO, ...)
+- Unix
